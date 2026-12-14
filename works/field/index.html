@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Аналитика полевой работы — Вячеслав Григорович</title>
+<link rel="icon" href="../../media/mark.svg">
+<link rel="stylesheet" href="../../style.css">
+<link rel="stylesheet" href="report.css">
+<script defer src="report.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="../../index.html#projects"><span class="monogram">ВГ</span><span>Портфолио</span></a><a href="../../index.html#projects">Все проекты</a></div></header>
+<main class="wrap">
+  <h1>Аналитика полевой работы</h1>
+  <p class="lead">В 2025 году я разработал отчёт в Power BI для координации полевых команд в Новосибирске. Штаб отслеживал, как менялось число подписей по дням, и сравнивал результаты сотрудников, точек и округов.</p>
+  <section aria-label="Страницы отчёта">
+    <div class="toolbar">
+      <div class="filters" role="group" aria-label="Страница отчёта">
+        <button data-view="dynamics" aria-pressed="true">Общая динамика</button>
+        <button data-view="kep" aria-pressed="false">КЭП</button>
+      </div>
+      <button class="zoom" id="expand"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6M10 7v6M7 10h6"/></svg>Увеличить</button>
+    </div>
+    <div id="pages" aria-live="polite">
+      <figure id="dynamics">
+        <button class="picture" aria-label="Увеличить общую динамику"><img width="2560" height="1440" src="dynamics.png" alt="Общая динамика. 13 762 подписи за 564 выхода. График по дням и сравнение точек и округов."></button>
+        <figcaption><h2>Общая динамика</h2><p>С 8 апреля по 1 июня 2025 года команда собрала 13 762 подписи за 564 выхода. По графику видно, в какие дни сбор шёл активнее. Диаграммы внизу справа позволяют сравнить округа по общему результату и среднему числу подписей за выход.</p></figcaption>
+      </figure>
+      <figure id="kep" hidden>
+        <button class="picture" aria-label="Увеличить таблицы КЭП"><img width="2560" height="1440" src="kep.png" alt="КЭП. Результаты сотрудников по подписям и выходам, коэффициент эффективности. 7 628 подписей за 307 выходов."></button>
+        <figcaption><h2>Коэффициент эффективности пикетчика</h2><p>Для темы школьного питания с 26 апреля учтено 7 628 подписей за 307 выходов. В расчёте КЭП я объединил три показателя — число выходов, сумму подписей и средний результат за выход. Среднее влияет на коэффициент начиная с пятого выхода.</p></figcaption>
+      </figure>
+    </div>
+    <p class="note">Обе страницы восстановлены по данным и разметке отчёта Power BI. Имена сотрудников заменены номерами. В расчётах учтены записи с датами за 2025 год.</p>
+  </section>
+</main>
+<dialog id="viewer" aria-label="Просмотр страницы отчёта">
+  <div class="tools"><strong id="view-title"></strong><button id="scale">Увеличить</button><button id="close" autofocus>Закрыть</button></div>
+  <div class="canvas" tabindex="0" aria-label="Изображение отчёта"><img alt="" id="large"></div>
+</dialog>
+</body></html>

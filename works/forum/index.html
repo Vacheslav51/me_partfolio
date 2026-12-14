@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Форум - Новосибирская область - пространство диалога культур</title>
+    <!-- Подключение Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <!-- Подключение Font Awesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header с навигацией -->
+    <header class="header">
+        <div class="container header__container">
+            <div class="header__logo">
+                <img src="assets/logos/somi.png" alt="Логотип СОМИ" class="header__logo-img">
+            </div>
+            <nav class="header__nav" id="mainNav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">О проекте</a></li>
+                    <li class="nav__item"><a href="#program" class="nav__link">Программа</a></li>
+                    <li class="nav__item"><a href="#speakers" class="nav__link">Спикеры</a></li>
+                    <li class="nav__item"><a href="#partners" class="nav__link">Партнеры</a></li>
+                    <li class="nav__item"><a href="#contacts" class="nav__link">Контакты</a></li>
+                </ul>
+            </nav>
+            <button class="burger" id="burgerBtn" aria-label="Открыть меню">
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+                <span class="burger__line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container hero__container">
+                <h1 class="hero__title">Региональный научно-просветительский форум<br>«Новосибирская область — пространство диалога культур»</h1>
+                <p class="hero__subtitle">Научно-просветительский форум, направленный на развитие межкультурного диалога, формирование ценностных ориентиров молодежи и расширение образовательных гуманитарных практик в сфере традиционных духовно-нравственных ценностей России. Приурочен к Году единства народов России.</p>
+                    <div class="hero__info">
+                        <p class="hero__date"><i class="fas fa-calendar-alt"></i> Первая встреча: 20 февраля 2026, 16:00</p>
+                        <p class="hero__location"><i class="fas fa-map-marker-alt"></i> Новосибирский строительно-монтажный колледж, пр. Дзержинского, 1</p>
+                    </div>
+                    <p class="hero__additional">Всего в 2026 году планируется проведение 10 дискуссионных площадок на базе образовательных организаций Новосибирской области</p>   
+                <a href="#program" class="btn btn--primary">Программа форума</a>
+                <div class="hero__logos">
+                    <img src="assets/logos/somi.png" alt="АНО СОМИ" class="hero__logo">
+                    <img src="assets/logos/MinReg.jpg" alt="Министерство региональной политики" class="hero__logo">
+                    <img src="assets/logos/MinObr.jpg" alt="Министерство образования" class="hero__logo">
+                    <img src="assets/logos/NGYEY.png" alt="НГУЭУ" class="hero__logo">
+                </div>
+            </div>
+        </section>
+
+        <!-- О проекте -->
+        <section id="about" class="section about">
+            <div class="container">
+                <h2 class="section__title">О проекте</h2>
+                <div class="about__content">
+                    <p class="about__text">Научно-просветительский форум «Новосибирская область — пространство диалога культур» проводится в очном формате и направлен на вовлечение обучающихся образовательных организаций в научно-просветительские и образовательные мероприятия гуманитарной направленности. Форум ориентирован на формирование устойчивого интереса молодежи к вопросам истории, культуры, ценностей и современного общественного развития нашей страны.</p>
+                    <p class="about__text">Форум выступает площадкой для межкультурного и межнационального диалога, обсуждения актуальных гуманитарных и общественных вопросов, а также обмена мнениями между представителями образовательного, экспертного и студенческого сообществ. Особое внимание уделяется вопросам участия религиозных и государственных институтов в формировании гражданской идентичности на основе традиционных духовно-нравственных ценностей.</p>
+                    <p class="about__text">Проект реализуется на базе образовательных организаций среднего профессионального и высшего образования Новосибирской области и приурочен к Году единства народов России. Форум является элементом системной работы Правительства Новосибирской области в сфере укрепления гражданского единства, межнационального и межконфессионального согласия, сохранения этнокультурного многообразия народов Российской Федерации, проживающих на территории Новосибирской области, защиту прав национальных меньшинств и профилактику межнациональных (межэтнических) конфликтов.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Форматы и направления -->
+        <section class="section formats">
+            <div class="container">
+                <h2 class="section__title">Форматы и направления форума</h2>
+                <div class="formats__grid">
+                    <div class="format-card">
+                        <div class="format-card__icon"><i class="fas fa-chalkboard-teacher"></i></div>
+                        <h3 class="format-card__title">Лекции</h3>
+                        <p class="format-card__text">Ведущие эксперты и исследователи делятся знаниями</p>
+                    </div>
+                    <div class="format-card">
+                        <div class="format-card__icon"><i class="fas fa-users"></i></div>
+                        <h3 class="format-card__title">Панельные дискуссии</h3>
+                        <p class="format-card__text">Обсуждение актуальных вопросов с участием профессионалов</p>
+                    </div>
+                    <div class="format-card">
+                        <div class="format-card__icon"><i class="fas fa-gamepad"></i></div>
+                        <h3 class="format-card__title">Интерактивные форматы / квизы</h3>
+                        <p class="format-card__text">Увлекательные викторины и игры на знание культуры</p>
+                    </div>
+                    <div class="format-card">
+                        <div class="format-card__icon"><i class="fas fa-lightbulb"></i></div>
+                        <h3 class="format-card__title">Просветительские мероприятия</h3>
+                        <p class="format-card__text">Мастер-классы, открытые уроки и творческие встречи</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Программа форума -->
+        <section id="program" class="section program">
+            <div class="container">
+                <h2 class="section__title">Программа форума</h2>
+                <p class="program__intro">Типовая программа заседания научно-просветительского форума «Новосибирск — пространство диалога культур»</p>
+                
+                <div class="program__schedule">
+                    <div class="schedule-item">
+                        <div class="schedule-item__time">60 минут</div>
+                        <div class="schedule-item__description">
+                            <strong>Выступление приглашенных экспертов и почетных гостей</strong> по вопросам:
+                            <ul class="schedule-item__list">
+                                <li>история традиционных религий в Новосибирской области;</li>
+                                <li>взаимодействие традиционных конфессий в Новосибирской области;</li>
+                                <li>профилактика идеологии экстремизма и терроризма в цифровой сфере и межличностном общении;</li>
+                                <li>роль государственных и общественных институтов в формировании традиционных духовно-нравственных ценностей России.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-item__time">30 минут</div>
+                        <div class="schedule-item__description">
+                            <strong>Свободное общение студенческой аудитории с экспертами</strong> в формате «свободный микрофон»
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-item__time">15 минут</div>
+                        <div class="schedule-item__description">
+                            <strong>Кофе-пауза</strong>
+                        </div>
+                    </div>
+                    
+                    <div class="schedule-item">
+                        <div class="schedule-item__time">30 минут</div>
+                        <div class="schedule-item__description">
+                            <strong>Викторина для участников дискуссии</strong>
+                            <p class="schedule-item__prizes">Предусмотрен наградной фонд (сертификат в магазин электронной техники):</p>
+                            <ul class="schedule-item__prize-list">
+                                <li>1 место — номиналом 3 500 рублей</li>
+                                <li>2 место — номиналом 2 500 рублей</li>
+                                <li>3 место — номиналом 1 500 рублей</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="program__note">
+                    <p><i class="fas fa-info-circle"></i> Программа может быть скорректирована. Следите за обновлениями на сайте.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Полезная информация для участников форума -->
+        <section class="section info">
+            <div class="container">
+                <h2 class="section__title">Полезная информация для участников форума</h2>
+                <div class="info__teaser">
+                    <p>Материалы ниже — основа для вопросов квиза. Здесь собраны определения, факты, правила общения и маркеры «что важно помнить», чтобы расширить знания, уверенно пройти квиз и претендовать на призы и поощрения. <strong>Знание — это сила.</strong></p>
+                </div>
+                
+                <div class="accordion" id="accordion">
+                    <!-- Вкладка 1: Межкультурный диалог и многообразие России -->
+                    <div class="accordion__item">
+                        <button class="accordion__header" id="accordionBtn1">
+                            <span class="accordion__title">Межкультурный диалог и многообразие России</span>
+                            <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="accordion__content" id="accordionContent1">
+                            <div class="info-card">
+                                <h4>Россия: многообразие как норма</h4>
+                                <p>Россия — страна культурного и этнического многообразия: языки, традиции, религии, разные исторические траектории регионов.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Межкультурный диалог</h4>
+                                <p>Диалог — это умение разговаривать и договариваться, не обнуляя различия. Формула: <strong>«Различай, не разделяя!»</strong></p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Почему возникают недопонимания</h4>
+                                <p>Мы воспринимаем слова и поведение других через свою картину мира (опыт, воспитание, культура, религия, стереотипы), поэтому даже «простые вещи» могут читаться по-разному.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Что объединяет людей (3 базовые потребности)</h4>
+                                <ol>
+                                    <li>быть выслушанным;</li>
+                                    <li>быть принятым таким, какой есть;</li>
+                                    <li>чувствовать, что в твоём успехе заинтересованы.</li>
+                                </ol>
+                            </div>
+                            <div class="info-card">
+                                <h4>Практика диалога: 4 шага</h4>
+                                <p>Наблюдайте → слушайте и уточняйте → спрашивайте, как принято в культуре/религии другого → рассказывайте, как принято у вас (без давления).</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Вкладка 2: Гражданское единство и идентичность -->
+                    <div class="accordion__item">
+                        <button class="accordion__header" id="accordionBtn2">
+                            <span class="accordion__title">Гражданское единство и идентичность</span>
+                            <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="accordion__content" id="accordionContent2">
+                            <div class="info-card">
+                                <h4>Что такое гражданское единство</h4>
+                                <p>Это общая принадлежность к стране и обществу, где люди с разными корнями признают общие правила, ответственность и уважение.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Идентичность: "я" и "мы"</h4>
+                                <p>Личная идентичность — «кто я» и «что для меня важно». Групповая — «мы» (семья, город, народ, религия, страна). Риск начинается там, где «мы» строится на противопоставлении «они».</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Религия как фактор идентичности</h4>
+                                <p>Религия — элемент самобытности и институт, который консолидирует общество, обеспечивает самоорганизацию и формирует групповую идентичность.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Правило общения: "говорим с живым человеком"</h4>
+                                <p>Обсуждаем идеи и поступки — не превращаем человека в «шаблон».</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Что мешает разговору (и единству)</h4>
+                                <p>Эмоции/неприязнь; стремление «переубедить любой ценой»; предубеждения; неумение слушать и задавать вопросы; переход на личности.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Вкладка 3: Традиционные духовно-нравственные ценности -->
+                    <div class="accordion__item">
+                        <button class="accordion__header" id="accordionBtn3">
+                            <span class="accordion__title">Традиционные духовно-нравственные ценности</span>
+                            <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="accordion__content" id="accordionContent3">
+                            <div class="info-card">
+                                <h4>Уважение — базовый мост</h4>
+                                <p>Уважать взгляды другого возможно без отказа от своих — это фундамент гражданского диалога.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Подготовка к разговору на чувствительные темы</h4>
+                                <p>Три вопроса к себе: с кем говорю? что я чувствую и думаю? с чего начну разговор?</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Интернет-среда и безопасность</h4>
+                                <p>Интернет может становиться коммуникационной площадкой экстремистских группировок — поэтому важно уметь распознавать опасный контент и не попадаться на манипуляции.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Какие "крючки" используют координаторы экстремистов</h4>
+                                <p>Чаще всего апеллируют к установкам: <strong>долг, солидарность, чувство уязвимости, потребность в выживании, потребность в общности</strong></p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Признаки радикальной пропаганды (что должно насторожить)</h4>
+                                <p>Идеи «превосходства»; тезис «исконной вражды»; «неполноценность» групп; перенос вины отдельных людей на целую группу; «мирно сосуществовать невозможно»; призывы к насилию; конспирология/мистификация.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Указ №809: 17 традиционных ценностей (для квиза)</h4>
+                                <p>Жизнь; достоинство; права и свободы человека; патриотизм; гражданственность; служение Отечеству и ответственность за его судьбу; высокие нравственные идеалы; крепкая семья; созидательный труд; приоритет духовного над материальным; гуманизм; справедливость; коллективизм; взаимопомощь и взаимоуважение; историческая память и преемственность поколений; единство народов России; милосердие.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Понятно о сложном: что такое цивилизация?</h4>
+                                <p><strong>Простое:</strong> самобытный образ жизни общества.<br>
+                                <strong>Усложняем:</strong> исторически сложившиеся практики и институты, обеспечивающие безопасность и развитие человека.<br>
+                                <strong>Полная версия:</strong> практики и институты в экономической, политической, идеологической и военной сферах, которые обеспечивают безопасность и развитие человека как части конкретного общества и государства.</p>
+                            </div>
+                            <div class="info-card info-card--quote">
+                                <p>«Патриотизм — это не значит только одна любовь к своей Родине. Это гораздо больше... Это — сознание своей неотъемлемости от родины и неотъемлемое переживание вместе с ней ее счастливых и несчастных дней».</p>
+                                <cite>— Алексей Толстой</cite>
+                            </div>
+                            <div class="info-card info-card--quiz">
+                                <h4>Самопроверка (пример вопроса квиза)</h4>
+                                <p>Что сегодня подразумевается под «патриотизмом»? Изменилось ли его значение век спустя? Кто такой настоящий патриот?</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Вкладка 4: Новосибирская область как пространство диалога -->
+                    <div class="accordion__item">
+                        <button class="accordion__header" id="accordionBtn4">
+                            <span class="accordion__title">Новосибирская область как пространство диалога</span>
+                            <span class="accordion__icon"><i class="fas fa-chevron-down"></i></span>
+                        </button>
+                        <div class="accordion__content" id="accordionContent4">
+                            <div class="info-card">
+                                <h4>Новосибирск — крупнейший город за Уралом</h4>
+                                <p>Новосибирск — крупнейшая городская агломерация за Уралом и ключевой центр развития Сибири.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>"Этническая мозаика" города</h4>
+                                <p>Город развивался в условиях этнической мозаичности населения и конкуренции социальных, этнокультурных, языковых и конфессиональных стандартов.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Сколько народов живёт в Новосибирске</h4>
+                                <p>В городе проживает <strong>более 130 народов</strong> (в т.ч. русские, немцы, украинцы, татары, казахи, узбеки, таджики, армяне, азербайджанцы, киргизы и др.).</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Религиозная карта</h4>
+                                <p>Действуют <strong>свыше 130 религиозных объединений и организаций</strong>; представлены традиционные для России религии и крупные конфессии.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Совет глав религиозных организаций (2015)</h4>
+                                <p>В 2015 году создан Совет глав религиозных организаций традиционных для России религий; он объединил представителей РПЦ, ДУМ НСО, буддийской общины «Ринчин», Еврейского центра «Бейт Менахем», Армянской Апостольской Церкви.</p>
+                            </div>
+                            <div class="info-card">
+                                <h4>Почему регион — "пространство диалога"</h4>
+                                <p>При большом этнокультурном и конфессиональном разнообразии именно культура общения и взаимодействия становится условием устойчивости и развития.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Спикеры и эксперты -->
+        <section id="speakers" class="section speakers">
+            <div class="container">
+                <h2 class="section__title">Спикеры и эксперты</h2>
+                <div class="speakers__grid" id="speakersGrid">
+                    <!-- Карточки будут заполнены через JS, но для надежности добавим заглушки -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Организаторы и партнеры -->
+        <section id="partners" class="section partners">
+            <div class="container">
+                <h2 class="section__title">Организаторы и партнеры</h2>
+                <div class="partners__grid">
+                    <div class="partner-card">
+                        <img src="assets/logos/somi.png" alt="АНО СОМИ" class="partner-card__logo">
+                        <p class="partner-card__name">Организатор проекта<br>АНО «СОМИ»</p>
+                    </div>
+                    <div class="partner-card">
+                        <img src="assets/logos/MinReg.jpg" alt="Министерство региональной политики" class="partner-card__logo">
+                        <p class="partner-card__name">Министерство региональной политики<br>Новосибирской области</p>
+                    </div>
+                    <div class="partner-card">
+                        <img src="assets/logos/NGYEY.png" alt="НГУЭУ" class="partner-card__logo">
+                        <p class="partner-card__name">Новосибирский государственный<br>университет экономики и управления</p>
+                    </div>
+                    <div class="partner-card">
+                        <img src="assets/logos/MinObr.jpg" alt="Министерство образования" class="partner-card__logo">
+                        <p class="partner-card__name">Министерство образования<br>Новосибирской области</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Регистрация -->
+        <section class="section registration">
+            <div class="container">
+                <div class="registration__content">
+                    <h2 class="registration__title">Программа форума</h2>
+                    <p class="registration__text">Темы встреч, время выступлений и участники дискуссий</p>
+                    <a href="#program" class="btn btn--primary btn--large">Смотреть программу</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Новости / обновления -->
+        <section class="section news">
+            <div class="container">
+                <h2 class="section__title">Новости и обновления</h2>
+                <div class="news__grid">
+                    <div class="news-card">
+                        <div class="news-card__date">15 апреля 2026</div>
+                        <h3 class="news-card__title">Открыта регистрация на форум</h3>
+                        <p class="news-card__excerpt">Приглашаем всех желающих принять участие в мероприятиях форума. Регистрация открыта до 30 апреля.</p>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-card__date">10 апреля 2026</div>
+                        <h3 class="news-card__title">Определены площадки проведения</h3>
+                        <p class="news-card__excerpt">Форум пройдет на базе 10 образовательных организаций Новосибирской области.</p>
+                    </div>
+                    <div class="news-card">
+                        <div class="news-card__date">1 апреля 2026</div>
+                        <h3 class="news-card__title">Состав экспертов пополняется</h3>
+                        <p class="news-card__excerpt">К участию в форуме присоединились ведущие эксперты в области межкультурной коммуникации.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты -->
+        <section id="contacts" class="section contacts">
+            <div class="container">
+                <h2 class="section__title">Контакты</h2>
+                <div class="contacts__grid">
+                    <div class="contact-info">
+                        <h3 class="contact-info__title">Организатор</h3>
+                        <p class="contact-info__text">АНО «Сибирское общество международных исследований»</p>
+                    </div>
+                    <div class="contact-info">
+                        <h3 class="contact-info__title"></h3>
+                        <p class="contact-info__text"></p>
+                    </div>
+                    <div class="contact-info">
+                        <h3 class="contact-info__title">Социальные сети</h3>
+                        <div class="social-links">
+                            <a href="https://vk.com/somi_sirs_novosibirsk" class="social-link" aria-label="ВКонтакте"><i class="fab fa-vk"></i></a>
+                            <a href="https://t.me/somi_sirsnsk" class="social-link" aria-label="Telegram"><i class="fab fa-telegram-plane"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__container">
+            <p class="footer__text">© 2026 АНО «Сибирское общество международных исследований». Все права защищены.</p>
+            <p class="footer__text">Проект реализуется при поддержке Правительства Новосибирской области</p>
+        </div>
+    </footer>
+
+    <!-- Модальное окно для спикеров -->
+    <div class="modal" id="speakerModal">
+        <div class="modal__content">
+            <span class="modal__close" id="closeModal">&times;</span>
+            <div class="modal__body" id="modalBody">
+                <!-- Контент будет заполняться через JS -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+<a href="../../index.html#projects" style="position:fixed;z-index:1500;bottom:15px;left:15px;background:#073a2e;color:#fff;padding:9px 16px;font:600 14px/1.5 Arial,sans-serif;border:1px solid #ffffff73;box-shadow:0 3px 14px #0002;border-radius:22px;text-decoration:none">Все проекты</a>
+</body>
+</html>

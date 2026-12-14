@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Бизнес-игра «Монетизатор» в Новосибирске — новые идеи для роста бизнеса</title>
+  <meta name="description" content="«Монетизатор» — бизнес-игра для предпринимателей Новосибирска: мозговой штурм на реальных кейсах, новые маркетинговые идеи, деловые контакты и план действий на 72 часа.">
+  <meta property="og:title" content="Бизнес-игра «Монетизатор» — Новосибирск">
+  <meta property="og:description" content="Мозговой штурм на реальных бизнес-кейсах: идеи, контакты и план действий.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="img/emblem.png">
+  <meta name="theme-color" content="#102B24">
+  <link rel="icon" href="img/emblem.png" type="image/png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="header" id="top">
+  <div class="container header__inner">
+    <a href="#top" class="logo" aria-label="Монетизатор — Новосибирск">
+      <span class="logo__name">МОНЕТИЗАТОР</span>
+      <span class="logo__city">Новосибирск</span>
+    </a>
+
+    <nav class="nav" id="nav" aria-label="Основная навигация">
+      <a href="#about">Об игре</a>
+      <a href="#steps">Как проходит</a>
+      <a href="#results">Результаты</a>
+      <a href="#organizer">Организатор</a>
+      <a href="#faq">FAQ</a>
+      <a href="#signup" class="btn btn--gold btn--sm nav__cta">Оставить заявку</a>
+    </nav>
+
+    <button class="burger" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero__glow" aria-hidden="true"></div>
+  <div class="container hero__inner">
+    <div class="hero__content">
+      <p class="eyebrow">Бизнес-игра</p>
+      <h1 class="hero__title">Новые идеи для роста вашего бизнеса</h1>
+      <p class="hero__subtitle">Мозговой штурм на реальных кейсах для предпринимателей Новосибирска</p>
+      <a href="#signup" class="btn btn--gold btn--lg">
+        Записаться на игру
+        <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+
+      <ul class="hero__facts">
+        <li>
+          <span class="icon-ring">
+            <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.4-.2 4.1 1.3 4.6 4.3"/></svg>
+          </span>
+          <span><b>4–8</b><br>участников</span>
+        </li>
+        <li>
+          <span class="icon-ring">
+            <svg viewBox="0 0 24 24"><path d="M12 3l9 4.5-9 4.5-9-4.5z"/><path d="M3 12l9 4.5 9-4.5"/><path d="M3 16.5L12 21l9-4.5"/></svg>
+          </span>
+          <span>Реальные<br>бизнес-кейсы</span>
+        </li>
+        <li>
+          <span class="icon-ring">
+            <svg viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.2"/><circle cx="5" cy="18" r="2.2"/><circle cx="19" cy="18" r="2.2"/><path d="M11 7l-5 9M13 7l5 9M7.2 18h9.6"/></svg>
+          </span>
+          <span>Новые<br>деловые связи</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Визуал: эмблема игры и карты кейсов -->
+    <div class="hero__visual" aria-hidden="true">
+      <div class="orbit orbit--1"></div>
+      <div class="orbit orbit--2"></div>
+      <div class="game-card game-card--a">
+        <span class="game-card__label">Кейс</span>
+        <span class="game-card__num">№ 17</span>
+        <span class="game-card__line"></span>
+        <span class="game-card__text">Коллаборация с&nbsp;соседним бизнесом</span>
+      </div>
+      <div class="game-card game-card--b">
+        <span class="game-card__label">Кейс</span>
+        <span class="game-card__num">№ 42</span>
+        <span class="game-card__line"></span>
+        <span class="game-card__text">Новый источник дохода из&nbsp;старой базы</span>
+      </div>
+      <div class="game-card game-card--c">
+        <span class="game-card__label">Профиты</span>
+        <span class="game-card__coins"><i></i><i></i><i></i></span>
+      </div>
+      <img class="hero__emblem" src="img/emblem.png" alt="" width="460" height="460">
+      <div class="hero__badge">
+        <span class="hero__badge-num">80+</span>
+        <span class="hero__badge-text">реальных кейсов<br>в колоде</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="benefits section--light" id="about">
+  <div class="container benefits__grid">
+    <article class="benefit">
+      <svg class="benefit__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M30 6c6 0 12 6 12 12-4 6-10 12-17 15l-10-10C18 16 24 10 30 6z"/><circle cx="31" cy="17" r="3.5"/><path d="M15 23l-6 1-4 6 9-1M25 33l-1 6-6 4 1-9M12 36l-5 5"/></svg>
+      <div>
+        <h3>Найти точки роста</h3>
+        <p>Сгенерируйте нестандартные маркетинговые решения и новые источники дохода для своего бизнеса</p>
+      </div>
+    </article>
+    <article class="benefit">
+      <svg class="benefit__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 20l8-8 8 3 6-3 10 0 8 8"/><path d="M12 12l-8 8 12 12c1.5 1.5 3.5 1.5 5 0"/><path d="M44 20L32 32c-1.5 1.5-3.5 1.5-5 0l-9-9 6-4 9 8"/><path d="M21 32l3 3c1.5 1.5 3.5 1.5 5 0"/></svg>
+      <div>
+        <h3>Расширить круг контактов</h3>
+        <p>Познакомьтесь с активными предпринимателями Новосибирска и найдите партнёров для коллабораций</p>
+      </div>
+    </article>
+    <article class="benefit">
+      <svg class="benefit__icon" viewBox="0 0 48 48" aria-hidden="true"><circle cx="22" cy="26" r="17"/><circle cx="22" cy="26" r="10.5"/><circle cx="22" cy="26" r="4"/><path d="M22 26L40 8M34 8h6v6"/></svg>
+      <div>
+        <h3>Выйти из привычной логики</h3>
+        <p>Взгляните на свой бизнес глазами других предпринимателей и получите свежие идеи</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about section--white">
+  <div class="container about__grid">
+    <div class="about__text">
+      <p class="eyebrow eyebrow--dark">Что такое «Монетизатор»</p>
+      <h2 class="section-title">Мозговой штурм, где идеи рождаются из&nbsp;чужих успешных решений</h2>
+      <p>«Монетизатор» — формат мозгового штурма для предпринимателей, построенный на работе с реальными кейсами. На столе раскладываются карты с бизнес-решениями, которые уже внедрили другие предприниматели. Каждый участник вытягивает карту и на её основе придумывает идеи для своего бизнеса.</p>
+      <p>Игра разработана по авторской методике Владислава Бермуды. В её основе — более 80 реальных кейсов.</p>
+    </div>
+    <div class="about__side">
+      <h3 class="about__side-title">Кому подойдёт</h3>
+      <ul class="audience">
+        <li><span class="dot"></span>Собственникам бизнеса</li>
+        <li><span class="dot"></span>Экспертам</li>
+        <li><span class="dot"></span>Директорам по развитию</li>
+        <li><span class="dot"></span>Маркетологам</li>
+      </ul>
+      <div class="formats">
+        <div class="format">
+          <span class="format__tag">Офлайн</span>
+          <p>Живая и энергичная атмосфера для нетворкинга за одним столом</p>
+        </div>
+        <div class="format">
+          <span class="format__tag">Онлайн</span>
+          <p>Удобно для участников из&nbsp;разных городов</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ STEPS ============ -->
+<section class="steps section--dark" id="steps">
+  <div class="container">
+    <div class="steps__head">
+      <h2 class="section-title section-title--light">Как проходит игра</h2>
+      <span class="steps__rule" aria-hidden="true"></span>
+      <p class="steps__lead">Динамичный формат мозгового штурма на&nbsp;основе реальных бизнес-кейсов — шесть этапов от знакомства до готового плана.</p>
+    </div>
+
+    <ol class="steps__list">
+      <li class="step">
+        <div class="step__icon">
+          <span class="step__num">1</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 19c.6-3.2 2.8-5 5.5-5s4.9 1.8 5.5 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14.2c2.4-.2 4.1 1.3 4.6 4.3"/></svg>
+        </div>
+        <h3>Знакомство</h3>
+        <p>Кратко рассказываем о своём бизнесе и целях участия</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <span class="step__num">2</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="11" height="15" rx="1.5" transform="rotate(-10 8.5 13.5)"/><rect x="10" y="4" width="11" height="15" rx="1.5" transform="rotate(8 15.5 11.5)"/></svg>
+        </div>
+        <h3>Выбор кейса</h3>
+        <p>Вытягиваем карту и вместе с ведущим разбираем механику решения</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <span class="step__num">3</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2V16h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/></svg>
+        </div>
+        <h3>Генерация идей</h3>
+        <p>Придумываем идеи для своего бизнеса — около 2&nbsp;минут на кейс</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <span class="step__num">4</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16"/><rect x="5" y="12" width="3" height="6"/><rect x="10.5" y="8" width="3" height="10"/><rect x="16" y="4" width="3" height="14"/></svg>
+        </div>
+        <h3>Подведение итогов</h3>
+        <p>Оцениваем идеи тайным голосованием и начисляем игровые «профиты»</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <span class="step__num">5</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="9" r="2.6"/><circle cx="17" cy="9" r="2.6"/><path d="M2.5 19c.5-2.8 2.3-4.4 4.5-4.4s4 1.6 4.5 4.4M12.5 19c.5-2.8 2.3-4.4 4.5-4.4s4 1.6 4.5 4.4"/><path d="M10 4.5l2-1.5 2 1.5"/></svg>
+        </div>
+        <h3>Мозговой штурм</h3>
+        <p>«Докручиваем» идеи друг для друга — по 15&nbsp;минут на каждого</p>
+      </li>
+      <li class="step">
+        <div class="step__icon">
+          <span class="step__num">6</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.3l2.8 2.7L16.2 9.5"/></svg>
+        </div>
+        <h3>Фиксация</h3>
+        <p>Выбираем 1–3 идеи, которые можно внедрить в течение 72&nbsp;часов</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ RESULTS ============ -->
+<section class="results section--light" id="results">
+  <div class="container results__grid">
+    <h2 class="results__title">Результат —<br>идеи, контакты,<br><span class="gold-text">план действий</span></h2>
+
+    <div class="results__body">
+      <p class="results__lead">По итогам игры каждый участник получает:</p>
+      <div class="results__items">
+        <article class="result">
+          <svg class="result__icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="8" width="30" height="36" rx="3"/><path d="M18 8V5h12v3"/><path d="M16 22l3 3 6-6M16 34l3 3 6-6M29 23h4M29 35h4"/></svg>
+          <div>
+            <h3>Конкретный план действий</h3>
+            <p>С понятными шагами и показателями эффективности для своего бизнеса</p>
+          </div>
+        </article>
+        <article class="result">
+          <svg class="result__icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M4 20l8-8 8 3 6-3 10 0 8 8"/><path d="M12 12l-8 8 12 12c1.5 1.5 3.5 1.5 5 0"/><path d="M44 20L32 32c-1.5 1.5-3.5 1.5-5 0l-9-9 6-4 9 8"/><path d="M21 32l3 3c1.5 1.5 3.5 1.5 5 0"/></svg>
+          <div>
+            <h3>Новые деловые контакты</h3>
+            <p>И возможности для совместных проектов и коллабораций</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ORGANIZER ============ -->
+<section class="organizer section--dark" id="organizer">
+  <svg class="organizer__city" viewBox="0 0 900 300" preserveAspectRatio="xMaxYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="cityFade" x1="0" x2="1" y1="0" y2="0">
+        <stop offset="0" stop-color="#C6A15D" stop-opacity="0"/>
+        <stop offset=".45" stop-color="#C6A15D" stop-opacity=".35"/>
+        <stop offset="1" stop-color="#C6A15D" stop-opacity=".55"/>
+      </linearGradient>
+    </defs>
+    <g fill="none" stroke="url(#cityFade)" stroke-width="1.4">
+      <!-- силуэт города -->
+      <path d="M300 260v-40h22v-30h18v70M350 260v-90h26v90M386 260v-60h14v-24h20v84M430 260v-120h12v-14h10v14h12v120M474 260v-70h30v70M512 260v-100h24v100M546 260v-50h20v-40h16v90M592 260v-130h20v130M620 260v-80h28v80"/>
+      <!-- арочный мост -->
+      <path d="M560 236 C 650 110, 800 110, 890 236"/>
+      <path d="M520 236 H900"/>
+      <path d="M520 244 H900" stroke-opacity=".5"/>
+      <path d="M590 236v-38M620 236v-64M650 236v-82M680 236v-94M710 236v-100M740 236v-100M770 236v-94M800 236v-82M830 236v-64M860 236v-38"/>
+    </g>
+  </svg>
+
+  <div class="container organizer__inner">
+    <figure class="organizer__photo">
+      <!-- Замените img/organizer.jpg на фото Николая. Пока файла нет, показывается заглушка. -->
+      <img src="img/organizer.jpg" alt="Николай Савочкин" width="440" height="520" onerror="this.remove()">
+      <div class="organizer__placeholder" aria-hidden="true">
+        <svg viewBox="0 0 120 140"><circle cx="60" cy="48" r="26"/><path d="M12 140c2-32 22-50 48-50s46 18 48 50z"/></svg>
+      </div>
+    </figure>
+
+    <div class="organizer__text">
+      <p class="eyebrow">Организатор в Новосибирске</p>
+      <h2 class="organizer__name">Николай Савочкин</h2>
+      <p>Предприниматель и организатор бизнес-мероприятий в Новосибирске. Развивает локальное деловое сообщество, объединяя предпринимателей для обмена опытом, поиска решений и запуска совместных проектов.</p>
+      <p class="organizer__note">Игра проводится по авторской методике Владислава Бермуды.</p>
+      <a href="https://www.instagram.com/snm_nsk/" class="social-link" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1" fill="currentColor" stroke="none"/></svg>
+        @snm_nsk
+      </a>
+      <p class="footnote">Instagram принадлежит компании Meta, признанной экстремистской организацией и запрещённой на территории РФ.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="faq section--white" id="faq">
+  <div class="container faq__grid">
+    <div>
+      <p class="eyebrow eyebrow--dark">FAQ</p>
+      <h2 class="section-title">Частые вопросы</h2>
+      <p class="faq__lead">Не нашли ответ? Оставьте заявку — организатор свяжется с вами и всё расскажет.</p>
+    </div>
+
+    <div class="faq__list">
+      <details class="faq__item" open>
+        <summary>Нужно ли как-то готовиться к игре?</summary>
+        <p>Специальной подготовки не нужно. Достаточно коротко рассказать о своём бизнесе и сформулировать, чего вы хотите от игры: новых клиентов, источников дохода, партнёров.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Сколько длится игра?</summary>
+        <p>Длительность зависит от числа участников: на мозговой штурм для каждого игрока отводится около 15 минут. Точное время сообщим при записи.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Сколько человек участвует?</summary>
+        <p>За одним столом играют от 4 до 8 человек — так каждый получает достаточно внимания, а идей хватает на всех.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Подойдёт ли игра, если у меня небольшой бизнес?</summary>
+        <p>Да. Кейсы в колоде — это механики, которые можно адаптировать под бизнес любого масштаба: от частного эксперта до компании с командой.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Есть ли онлайн-формат?</summary>
+        <p>Игра проходит офлайн в Новосибирске и в онлайн-формате. Онлайн удобен, если вы в другом городе. Формат ближайшей игры уточняйте при записи.</p>
+      </details>
+      <details class="faq__item">
+        <summary>Что я получу в итоге?</summary>
+        <p>1–3 идеи, которые можно внедрить в течение 72 часов, план действий с показателями эффективности и новые деловые контакты.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SIGNUP ============ -->
+<section class="signup section--light" id="signup">
+  <div class="container signup__grid">
+    <div class="signup__text">
+      <h2 class="signup__title">Примите участие<br><span class="gold-text">в ближайшей игре</span></h2>
+      <p>Оставьте заявку, и мы сообщим вам дату, формат и детали ближайшей игры «Монетизатор» в Новосибирске.</p>
+    </div>
+
+    <form class="form" id="signup-form" novalidate>
+      <label class="field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c.8-4 4-6.5 8-6.5s7.2 2.5 8 6.5"/></svg>
+        <input type="text" name="name" placeholder="Ваше имя" autocomplete="name" required>
+      </label>
+      <label class="field">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+        <input type="tel" name="phone" placeholder="+7 (___) ___-__-__" autocomplete="tel" inputmode="tel" required>
+      </label>
+      <!-- Ловушка для спам-ботов, людям не видна -->
+      <input type="text" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <button type="submit" class="btn btn--gold btn--block">
+        Записаться на игру
+        <svg class="btn__arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </button>
+
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        <span>Я согласен(а) на обработку персональных данных в соответствии с <a href="privacy.html" target="_blank">политикой конфиденциальности</a></span>
+      </label>
+      <p class="form__msg" id="form-msg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer__inner">
+    <a href="#top" class="logo logo--sm">
+      <span class="logo__name">МОНЕТИЗАТОР</span>
+      <span class="logo__city">Новосибирск</span>
+    </a>
+    <nav class="footer__nav" aria-label="Навигация в подвале">
+      <a href="#about">Об игре</a>
+      <a href="#steps">Как проходит</a>
+      <a href="#organizer">Организатор</a>
+      <a href="#faq">FAQ</a>
+      <a href="privacy.html">Политика конфиденциальности</a>
+    </nav>
+    <p class="footer__copy">© <span id="year">2026</span> Бизнес-игра «Монетизатор», Новосибирск</p>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -26,22 +26,27 @@ document.addEventListener('DOMContentLoaded', () => {
     burger.setAttribute('aria-expanded', String(open));
     burger.setAttribute('aria-label', open ? 'Закрыть меню' : 'Открыть меню');
   });
-  nav.querySelectorAll('a').forEach(a => a.addEventListener('click', closeMenu));
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+  nav.querySelectorAll('a').forEach((a) => a.addEventListener('click', closeMenu));
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeMenu();
+  });
 
   /* ---------- Появление блоков при прокрутке ---------- */
   const revealTargets = document.querySelectorAll(
-    '.benefit, .about__text, .about__side, .steps__head, .step, .results__title, .result, .organizer__photo, .organizer__text, .faq__grid > div:first-child, .faq__item, .signup__text, .form'
+    '.benefit, .about__text, .about__side, .steps__head, .step, .results__title, .result, .organizer__photo, .organizer__text, .faq__grid > div:first-child, .faq__item, .signup__text, .form',
   );
   if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver(entries => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.classList.add('is-visible');
-          io.unobserve(entry.target);
-        }
-      });
-    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12, rootMargin: '0px 0px -40px 0px' },
+    );
     revealTargets.forEach((el, i) => {
       el.classList.add('reveal');
       if (el.classList.contains('step')) el.style.transitionDelay = `${(i % 6) * 70}ms`;
@@ -51,7 +56,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---------- Маска телефона +7 (___) ___-__-__ ---------- */
   const phone = document.querySelector('input[name="phone"]');
-  const formatPhone = value => {
+  const formatPhone = (value) => {
     let d = value.replace(/\D/g, '');
     if (d.startsWith('8')) d = '7' + d.slice(1);
     if (!d.startsWith('7')) d = '7' + d;
@@ -65,9 +70,15 @@ document.addEventListener('DOMContentLoaded', () => {
     if (p.length > 8) out += '-' + p.slice(8, 10);
     return out;
   };
-  phone.addEventListener('focus', () => { if (!phone.value) phone.value = '+7 '; });
-  phone.addEventListener('blur', () => { if (phone.value.replace(/\D/g, '').length <= 1) phone.value = ''; });
-  phone.addEventListener('input', () => { phone.value = formatPhone(phone.value); });
+  phone.addEventListener('focus', () => {
+    if (!phone.value) phone.value = '+7 ';
+  });
+  phone.addEventListener('blur', () => {
+    if (phone.value.replace(/\D/g, '').length <= 1) phone.value = '';
+  });
+  phone.addEventListener('input', () => {
+    phone.value = formatPhone(phone.value);
+  });
 
   /* ---------- Отправка формы ---------- */
   const form = document.getElementById('signup-form');
@@ -81,10 +92,14 @@ document.addEventListener('DOMContentLoaded', () => {
     msg.className = 'form__msg' + (type ? ' is-' + type : '');
   };
 
-  [nameInput, phone].forEach(el => el.addEventListener('input', () => el.classList.remove('is-invalid')));
-  consent.addEventListener('change', () => consent.closest('.consent').classList.remove('is-invalid'));
+  [nameInput, phone].forEach((el) =>
+    el.addEventListener('input', () => el.classList.remove('is-invalid')),
+  );
+  consent.addEventListener('change', () =>
+    consent.closest('.consent').classList.remove('is-invalid'),
+  );
 
-  form.addEventListener('submit', async e => {
+  form.addEventListener('submit', async (e) => {
     e.preventDefault();
     setMsg('');
 
@@ -92,9 +107,18 @@ document.addEventListener('DOMContentLoaded', () => {
     const digits = phone.value.replace(/\D/g, '');
     let ok = true;
 
-    if (name.length < 2) { nameInput.classList.add('is-invalid'); ok = false; }
-    if (digits.length !== 11) { phone.classList.add('is-invalid'); ok = false; }
-    if (!consent.checked) { consent.closest('.consent').classList.add('is-invalid'); ok = false; }
+    if (name.length < 2) {
+      nameInput.classList.add('is-invalid');
+      ok = false;
+    }
+    if (digits.length !== 11) {
+      phone.classList.add('is-invalid');
+      ok = false;
+    }
+    if (!consent.checked) {
+      consent.closest('.consent').classList.add('is-invalid');
+      ok = false;
+    }
 
     if (!ok) {
       setMsg('Пожалуйста, укажите имя, телефон полностью и подтвердите согласие.', 'error');

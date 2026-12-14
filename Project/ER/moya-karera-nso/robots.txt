@@ -1,7 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin.php
-Disallow: /send.php
-Disallow: /data/
-
-Sitemap: https://example.ru/sitemap.xml

@@ -75,7 +75,7 @@ if ('IntersectionObserver' in window) {
     { threshold: 0.04 },
   );
   document
-    .querySelectorAll('.card,.background article,.about h2')
+    .querySelectorAll('.card,.background article,.about h2,.case')
     .forEach((el) => observer.observe(el));
 }
 document.addEventListener('animationend', (e) => {
@@ -100,6 +100,7 @@ filters.addEventListener('click', (event) => {
 
 // Небольшое смещение обложек вслед за курсором.
 cards.forEach((card) => {
+  if (!card.matches('a')) return;
   const surface = card.querySelector('.visual');
   card.addEventListener('pointermove', (e) => {
     if (!motion.matches || !hover.matches) return;

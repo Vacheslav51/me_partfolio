@@ -7,7 +7,7 @@
     <title>Вячеслав Григорович — портфолио проектов</title>
     <meta
       name="description"
-      content="Веб-разработка, аналитика в Power BI и работа со стартапами. Портфолио Вячеслава Григоровича, Новосибирск."
+      content="Веб-разработка, аналитика в Power BI, SEO и таргетированная реклама. Портфолио Вячеслава Григоровича, Новосибирск."
     />
     <link rel="icon" href="media/mark.svg" />
     <link rel="preload" href="media/lora.woff" as="font" type="font/woff" crossorigin />
@@ -48,6 +48,7 @@
         <a class="brand" href="#top"><span class="monogram">ВГ</span><span>Портфолио</span></a>
         <nav id="navigation" aria-label="Основная навигация">
           <a href="#projects">Проекты</a>
+          <a href="#promotion">Продвижение</a>
           <a href="#about">Обо мне</a>
           <a href="#contacts">Контакты</a>
         </nav>
@@ -71,8 +72,8 @@
           <div class="bio">
             <h1 id="name">Вячеслав Григорович</h1>
             <p>
-              Разрабатываю сайты и отчёты в Power&nbsp;BI.<br />Веду сообщество в
-              Unicorns’&nbsp;Room.
+              Разрабатываю сайты и отчёты в Power&nbsp;BI.<br />Занимаюсь SEO и таргетированной
+              рекламой.
             </p>
             <div class="info">
               <span
@@ -97,6 +98,7 @@
             <button data-filter="all" aria-pressed="true">Все</button>
             <button data-filter="web" aria-pressed="false">Сайты</button>
             <button data-filter="data" aria-pressed="false">Аналитика</button>
+            <button data-filter="marketing" aria-pressed="false">Продвижение</button>
           </div>
         </div>
         <div class="cards">
@@ -118,21 +120,71 @@
               >
             </div>
           </a>
-          <a class="card" data-type="data" href="works/field/index.html">
-            <div class="visual analytics">
-              <img
-                src="works/field/dynamics.png"
-                alt="График сбора подписей и результаты по округам"
-              />
+          <article class="card closed-card" data-type="data">
+            <div class="visual analytics" aria-hidden="true">
+              <svg class="dashboard" viewBox="0 0 320 164" fill="none">
+                <rect width="320" height="164" rx="10" fill="#fff" />
+                <rect width="320" height="30" rx="10" fill="#103f34" />
+                <path d="M0 19h320v11H0z" fill="#103f34" />
+                <g stroke="#e9c467" stroke-width="4" stroke-linecap="round">
+                  <path d="M14 20v-4m7 4v-8m7 8V8" />
+                </g>
+                <g stroke="#c1dfd3" stroke-width="4" stroke-linecap="round">
+                  <path d="M44 15h51m171 0h18m12 0h8" />
+                </g>
+                <g stroke="#e1eee9">
+                  <path d="M15 50h180M15 73h180M15 96h180M15 119h180M15 142h180M210 44v105" />
+                </g>
+                <g class="bars" stroke="#9cd7c2" stroke-width="13">
+                  <path
+                    d="M24 142v-20m23 20v-39m23 39v-28m23 28v-57m23 57v-46m23 46v-63m23 63v-49m23 49V68"
+                  />
+                </g>
+                <path
+                  class="trend"
+                  d="M17 112l30-25 23 10 23-26 23 9 23-18 23 10 23-22"
+                  stroke="#087055"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  pathLength="1"
+                />
+                <circle cx="185" cy="50" r="4.5" fill="#087055" />
+                <g stroke-width="13" transform="rotate(-90 265 83)">
+                  <circle cx="265" cy="83" r="31" stroke="#dcf0e9" />
+                  <circle cx="265" cy="83" r="31" stroke="#0a6951" stroke-dasharray="101 100" />
+                  <circle
+                    cx="265"
+                    cy="83"
+                    r="31"
+                    stroke="#edc360"
+                    stroke-dasharray="47 155"
+                    stroke-dashoffset="-106"
+                  />
+                </g>
+                <path
+                  d="M229 134h72m-72 10h39"
+                  stroke="#c9ded6"
+                  stroke-width="5"
+                  stroke-linecap="round"
+                />
+              </svg>
             </div>
             <div class="details">
-              <h3>Аналитика полевой работы</h3>
-              <p>Две страницы отчёта Power BI о результатах команды и динамике сбора подписей.</p>
-              <span class="action"
-                ><svg class="icon"><use href="#stats" /></svg>Открыть отчёт</span
-              >
+              <h3>Дашборды в Power BI</h3>
+              <p>
+                Настраиваю фильтры по датам и категориям, сравниваю показатели и показываю динамику
+                на графиках.
+              </p>
+              <span class="status-text confidential">
+                <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="4" y="10" width="16" height="12" rx="3" />
+                  <path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2" />
+                </svg>
+                NDA · Данные закрыты
+              </span>
             </div>
-          </a>
+          </article>
           <a class="card" data-type="web" href="works/game/index.html">
             <div class="visual game">
               <img src="works/game/img/emblem.png" alt="Эмблема бизнес-игры" />
@@ -148,25 +200,32 @@
               >
             </div>
           </a>
-          <a class="card" data-type="web" href="works/career/index.html">
-            <div class="visual career">
-              <img
-                src="works/career/assets/img/hero-bridge.svg"
-                alt="Арочный мост через Обь"
-                loading="lazy"
-              />
+          <a class="card" data-type="marketing" href="#promotion">
+            <div class="visual marketing-cover" aria-hidden="true">
+              <div class="search-preview">
+                <div class="search-line">
+                  <svg class="icon" viewBox="0 0 24 24">
+                    <circle cx="10" cy="10" r="7" />
+                    <path d="M15 15l6 6" /></svg
+                  >продвижение сайта
+                </div>
+                <div class="result-line"></div>
+                <div class="result-line"></div>
+                <div class="result-line"></div>
+              </div>
+              <span class="rank-stamp">SEO</span>
             </div>
             <div class="details">
-              <h3>Моя карьера</h3>
+              <h3>SEO и таргет</h3>
               <p>
-                Региональный сайт проекта «Моя карьера с Единой Россией» для соискателей и
-                работодателей.
+                Как привлекаю посетителей из поиска и настраиваю рекламу для набора участников и
+                записи на услуги.
               </p>
               <span class="action"
-                ><svg class="icon"><use href="#globe" /></svg>Смотреть сайт</span
+                ><svg class="icon"><use href="#stats" /></svg>Все пять проектов</span
               >
-            </div>
-          </a>
+            </div></a
+          >
           <a class="card" data-type="web" href="works/forum/index.html">
             <div class="visual forum">
               <img src="media/forum.jpg" alt="Выступление на форуме" loading="lazy" />
@@ -182,27 +241,119 @@
               >
             </div>
           </a>
-          <a class="card" data-type="web" href="works/profile/index.html">
-            <div class="visual personal">
-              <img
-                src="works/profile/assets/project.webp"
-                alt="Куртка с эмблемой команды наставников"
-                loading="lazy"
-              />
+          <article class="card closed-card" data-type="web">
+            <div class="visual closed-cover" aria-hidden="true">
+              <svg
+                viewBox="0 0 80 80"
+                class="lock"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.7"
+              >
+                <rect x="17" y="33" width="46" height="35" rx="7" />
+                <path d="M26 33V23a14 14 0 0 1 28 0v10" />
+                <circle cx="40" cy="48" r="3" />
+                <path d="M40 51v6" />
+              </svg>
             </div>
             <div class="details">
-              <h3>Кампании и проекты</h3>
+              <h3>Карьерный портал</h3>
               <p>
-                Личный сайт о работе с полевыми командами в трёх регионах России и молодёжных
-                проектах.
+                Сайт о профориентации с анонсами встреч и отдельными формами для участников и
+                работодателей.
               </p>
-              <span class="action"
-                ><svg class="icon"><use href="#globe" /></svg>Смотреть сайт</span
-              >
+              <span class="status-text">Материалы закрыты</span>
             </div>
-          </a>
+          </article>
         </div>
         <span class="sr" id="filter-result" aria-live="polite"></span>
+      </section>
+      <section id="promotion" aria-labelledby="promotion-title" class="promotion">
+        <div class="wrap">
+          <h2 id="promotion-title">Продвижение</h2>
+          <ul class="promotion-list" role="list">
+            <li class="case">
+              <div class="case-name">
+                <span class="case-label">SEO</span>
+                <h3>
+                  <a href="https://enduro-anapa.ru/" target="_blank" rel="noopener"
+                    >Эндуро Анапа <span aria-hidden="true">↗</span></a
+                  >
+                </h3>
+              </div>
+              <p>
+                Подобрал поисковые запросы о прокате электромотоциклов в Анапе. Обновил заголовок и
+                описание сайта, добавил цены и подробности маршрутов.
+              </p>
+              <div class="case-metric">
+                <span class="case-label">Результат</span>
+                <strong>С 15-го места в топ-5</strong>
+                <span>в поисковой выдаче</span>
+              </div>
+            </li>
+            <li class="case">
+              <div class="case-name">
+                <span class="case-label">Таргет</span>
+                <h3>Школа иностранных языков</h3>
+              </div>
+              <p>
+                В плане рекламы разделил аудиторию по целям. Для подготовки к экзамену предлагаю
+                разбор заданий, для разговорного английского — пробный диалог с преподавателем.
+              </p>
+              <div class="case-metric">
+                <span class="case-label">Цель</span>
+                <strong>С 900 до 540 ₽</strong>
+                <span>за запись на пробный урок</span>
+              </div>
+            </li>
+            <li class="case">
+              <div class="case-name">
+                <span class="case-label">SEO</span>
+                <h3>Интернет-магазин мебели</h3>
+              </div>
+              <p>
+                Предложил группировать мебель по типу и размеру. Так по запросу «угловой диван до
+                220 см» покупатель сразу увидит подходящие модели, цены и сроки доставки.
+              </p>
+              <div class="case-metric">
+                <span class="case-label">Цель</span>
+                <strong>С 1&nbsp;200 до 2&nbsp;100</strong>
+                <span>переходов из поиска в месяц</span>
+              </div>
+            </li>
+            <li class="case">
+              <div class="case-name">
+                <span class="case-label">Таргет</span>
+                <h3>«Я в деле»</h3>
+              </div>
+              <p>
+                Вместе с командой запустил рекламу предпринимательской программы. При бюджете
+                10&nbsp;000&nbsp;₽ мы привлекли 200 участников.
+              </p>
+              <div class="case-metric">
+                <span class="case-label">Результат</span>
+                <strong>50 ₽</strong>
+                <span>за участника программы</span>
+              </div>
+            </li>
+            <li class="case">
+              <div class="case-name">
+                <span class="case-label">SEO</span>
+                <h3>Сервис по ремонту техники</h3>
+              </div>
+              <p>
+                Для каждой неисправности предложил отдельную страницу. Если стиральная машина не
+                сливает воду, клиент сразу видит цену диагностики, сроки выезда и кнопку вызова
+                мастера.
+              </p>
+              <div class="case-metric">
+                <span class="case-label">Цель</span>
+                <strong>С 18 до 36</strong>
+                <span>заявок из поиска в месяц</span>
+              </div>
+            </li>
+          </ul>
+        </div>
       </section>
       <section class="about" id="about">
         <div class="wrap about-grid">
@@ -212,7 +363,7 @@
               <h3>Образование</h3>
               <p>
                 В 2025 году окончил НГТУ НЭТИ по направлению «Бизнес-информатика». Сейчас учусь в
-                магистратуре НГУ по направлению «Прикладная политология».
+                магистратуре НГУ.
               </p>
               <p>
                 В НГТУ прошёл профессиональную переподготовку по управлению и веб-разработке.

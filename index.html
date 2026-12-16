@@ -10,9 +10,9 @@
       content="Веб-разработка, аналитика в Power BI, SEO и таргетированная реклама. Портфолио Вячеслава Григоровича, Новосибирск."
     />
     <link rel="icon" href="media/mark.svg" />
-    <link rel="preload" href="media/lora.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="media/lora.woff" as="font" type="font/woff" crossorigin="" />
     <link rel="stylesheet" href="style.css" />
-    <script defer src="app.js"></script>
+    <script defer="" src="app.js"></script>
   </head>
   <body id="top">
     <svg
@@ -23,24 +23,24 @@
       aria-hidden="true"
     >
       <symbol id="pin" viewBox="0 0 24 24">
-        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
-        <circle cx="12" cy="10" r="2.8" />
+        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"></path>
+        <circle cx="12" cy="10" r="2.8"></circle>
       </symbol>
       <symbol id="globe" viewBox="0 0 24 24">
-        <circle cx="12" cy="12" r="9.4" />
-        <ellipse cx="12" cy="12" rx="4" ry="9.4" />
-        <path d="M3 9h18M3 15h18" />
+        <circle cx="12" cy="12" r="9.4"></circle>
+        <ellipse cx="12" cy="12" rx="4" ry="9.4"></ellipse>
+        <path d="M3 9h18M3 15h18"></path>
       </symbol>
       <symbol id="stats" viewBox="0 0 24 24">
-        <path d="M3 3v18h18M8 16v-4m5 4V5m5 11V9" stroke-width="2" />
+        <path d="M3 3v18h18M8 16v-4m5 4V5m5 11V9" stroke-width="2"></path>
       </symbol>
       <symbol id="plane" viewBox="0 0 24 24">
         <path
           d="M21.5 3.2 18 20.6c-.13.7-.85.9-1.36.55L10 16.3l-3.2 3.1-.9-6-4.2-1.45c-.93-.32-1.03-1.07.22-1.55L20.14 3c.67-.26 1.5-.24 1.36.2Z"
           fill="currentColor"
           stroke="none"
-        />
-        <path d="m6 13.4 11.8-7-8.8 8.7-.6 3.2Z" fill="var(--plane-bg,white)" stroke="none" />
+        ></path>
+        <path d="m6 13.4 11.8-7-8.8 8.7-.6 3.2Z" fill="var(--plane-bg,white)" stroke="none"></path>
       </symbol>
     </svg>
     <header>
@@ -49,7 +49,7 @@
         <nav id="navigation" aria-label="Основная навигация">
           <a href="#projects">Проекты</a>
           <a href="#promotion">Продвижение</a>
-          <a href="#about">Обо мне</a>
+          <a href="#skills">Навыки</a><a href="#about">Обо мне</a>
           <a href="#contacts">Контакты</a>
         </nav>
         <a
@@ -58,7 +58,7 @@
           target="_blank"
           rel="noopener"
           aria-label="Связаться в Telegram"
-          ><svg class="icon"><use href="#plane" /></svg>Связаться</a
+          ><svg class="icon"><use href="#plane"></use></svg>Связаться</a
         >
         <button class="menu" aria-label="Меню" aria-controls="navigation" aria-expanded="false">
           <span></span><span></span>
@@ -72,13 +72,12 @@
           <div class="bio">
             <h1 id="name">Вячеслав Григорович</h1>
             <p>
-              Разрабатываю сайты и отчёты в Power&nbsp;BI.<br />Занимаюсь SEO и таргетированной
-              рекламой.
+              Интернет-маркетолог · SEO и таргет<br />Разрабатываю сайты и отчёты в Power&nbsp;BI.
             </p>
             <div class="info">
               <span
-                ><svg class="icon"><use href="#pin" /></svg>Новосибирск</span
-              >
+                ><svg class="icon"><use href="#pin"></use></svg>Новосибирск</span
+              ><a class="jump" href="#promotion">Кейсы и цифры ↓</a>
             </div>
           </div>
           <img
@@ -94,7 +93,7 @@
       <section class="wrap projects" id="projects" aria-labelledby="projects-title">
         <div class="section-head">
           <h2 id="projects-title">Мои проекты</h2>
-          <div class="filters" role="group" aria-label="Тип проекта" hidden>
+          <div class="filters" role="group" aria-label="Тип проекта" hidden="">
             <button data-filter="all" aria-pressed="true">Все</button>
             <button data-filter="web" aria-pressed="false">Сайты</button>
             <button data-filter="data" aria-pressed="false">Аналитика</button>
@@ -116,29 +115,29 @@
               <h3>Эндуро Анапа</h3>
               <p>Сайт проката электромотоциклов с маршрутами, ценами и записью на заезд.</p>
               <span class="action"
-                ><svg class="icon"><use href="#globe" /></svg>Открыть сайт</span
+                ><svg class="icon"><use href="#globe"></use></svg>Открыть сайт</span
               >
             </div>
           </a>
-          <article class="card closed-card" data-type="data">
+          <article class="card closed-card" data-type="data" id="power-bi">
             <div class="visual analytics" aria-hidden="true">
               <svg class="dashboard" viewBox="0 0 320 164" fill="none">
-                <rect width="320" height="164" rx="10" fill="#fff" />
-                <rect width="320" height="30" rx="10" fill="#103f34" />
-                <path d="M0 19h320v11H0z" fill="#103f34" />
+                <rect width="320" height="164" rx="10" fill="#fff"></rect>
+                <rect width="320" height="30" rx="10" fill="#103f34"></rect>
+                <path d="M0 19h320v11H0z" fill="#103f34"></path>
                 <g stroke="#e9c467" stroke-width="4" stroke-linecap="round">
-                  <path d="M14 20v-4m7 4v-8m7 8V8" />
+                  <path d="M14 20v-4m7 4v-8m7 8V8"></path>
                 </g>
                 <g stroke="#c1dfd3" stroke-width="4" stroke-linecap="round">
-                  <path d="M44 15h51m171 0h18m12 0h8" />
+                  <path d="M44 15h51m171 0h18m12 0h8"></path>
                 </g>
                 <g stroke="#e1eee9">
-                  <path d="M15 50h180M15 73h180M15 96h180M15 119h180M15 142h180M210 44v105" />
+                  <path d="M15 50h180M15 73h180M15 96h180M15 119h180M15 142h180M210 44v105"></path>
                 </g>
                 <g class="bars" stroke="#9cd7c2" stroke-width="13">
                   <path
                     d="M24 142v-20m23 20v-39m23 39v-28m23 28v-57m23 57v-46m23 46v-63m23 63v-49m23 49V68"
-                  />
+                  ></path>
                 </g>
                 <path
                   class="trend"
@@ -148,11 +147,17 @@
                   stroke-linecap="round"
                   stroke-linejoin="round"
                   pathLength="1"
-                />
-                <circle cx="185" cy="50" r="4.5" fill="#087055" />
+                ></path>
+                <circle cx="185" cy="50" r="4.5" fill="#087055"></circle>
                 <g stroke-width="13" transform="rotate(-90 265 83)">
-                  <circle cx="265" cy="83" r="31" stroke="#dcf0e9" />
-                  <circle cx="265" cy="83" r="31" stroke="#0a6951" stroke-dasharray="101 100" />
+                  <circle cx="265" cy="83" r="31" stroke="#dcf0e9"></circle>
+                  <circle
+                    cx="265"
+                    cy="83"
+                    r="31"
+                    stroke="#0a6951"
+                    stroke-dasharray="101 100"
+                  ></circle>
                   <circle
                     cx="265"
                     cy="83"
@@ -160,14 +165,14 @@
                     stroke="#edc360"
                     stroke-dasharray="47 155"
                     stroke-dashoffset="-106"
-                  />
+                  ></circle>
                 </g>
                 <path
                   d="M229 134h72m-72 10h39"
                   stroke="#c9ded6"
                   stroke-width="5"
                   stroke-linecap="round"
-                />
+                ></path>
               </svg>
             </div>
             <div class="details">
@@ -178,8 +183,8 @@
               </p>
               <span class="status-text confidential">
                 <svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
-                  <rect x="4" y="10" width="16" height="12" rx="3" />
-                  <path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2" />
+                  <rect x="4" y="10" width="16" height="12" rx="3"></rect>
+                  <path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"></path>
                 </svg>
                 NDA · Данные закрыты
               </span>
@@ -196,7 +201,7 @@
                 записи.
               </p>
               <span class="action"
-                ><svg class="icon"><use href="#globe" /></svg>Смотреть сайт</span
+                ><svg class="icon"><use href="#globe"></use></svg>Смотреть сайт</span
               >
             </div>
           </a>
@@ -205,8 +210,8 @@
               <div class="search-preview">
                 <div class="search-line">
                   <svg class="icon" viewBox="0 0 24 24">
-                    <circle cx="10" cy="10" r="7" />
-                    <path d="M15 15l6 6" /></svg
+                    <circle cx="10" cy="10" r="7"></circle>
+                    <path d="M15 15l6 6"></path></svg
                   >продвижение сайта
                 </div>
                 <div class="result-line"></div>
@@ -222,7 +227,7 @@
                 записи на услуги.
               </p>
               <span class="action"
-                ><svg class="icon"><use href="#stats" /></svg>Все пять проектов</span
+                ><svg class="icon"><use href="#stats"></use></svg>Все пять проектов</span
               >
             </div></a
           >
@@ -237,7 +242,7 @@
                 участников.
               </p>
               <span class="action"
-                ><svg class="icon"><use href="#globe" /></svg>Смотреть сайт</span
+                ><svg class="icon"><use href="#globe"></use></svg>Смотреть сайт</span
               >
             </div>
           </a>
@@ -250,10 +255,10 @@
                 stroke="currentColor"
                 stroke-width="2.7"
               >
-                <rect x="17" y="33" width="46" height="35" rx="7" />
-                <path d="M26 33V23a14 14 0 0 1 28 0v10" />
-                <circle cx="40" cy="48" r="3" />
-                <path d="M40 51v6" />
+                <rect x="17" y="33" width="46" height="35" rx="7"></rect>
+                <path d="M26 33V23a14 14 0 0 1 28 0v10"></path>
+                <circle cx="40" cy="48" r="3"></circle>
+                <path d="M40 51v6"></path>
               </svg>
             </div>
             <div class="details">
@@ -262,7 +267,13 @@
                 Сайт о профориентации с анонсами встреч и отдельными формами для участников и
                 работодателей.
               </p>
-              <span class="status-text">Материалы закрыты</span>
+              <span class="status-text confidential"
+                ><svg class="icon" aria-hidden="true" viewBox="0 0 24 24">
+                  <rect x="4" y="10" width="16" height="12" rx="3"></rect>
+                  <path d="M7 10V7a5 5 0 0 1 10 0v3M12 15v2"></path>
+                </svg>
+                NDA · Материалы закрыты</span
+              >
             </div>
           </article>
         </div>
@@ -270,95 +281,804 @@
       </section>
       <section id="promotion" aria-labelledby="promotion-title" class="promotion">
         <div class="wrap">
-          <h2 id="promotion-title">Продвижение</h2>
-          <ul class="promotion-list" role="list">
-            <li class="case">
-              <div class="case-name">
-                <span class="case-label">SEO</span>
-                <h3>
-                  <a href="https://enduro-anapa.ru/" target="_blank" rel="noopener"
-                    >Эндуро Анапа <span aria-hidden="true">↗</span></a
+          <div class="case-top">
+            <h2 id="promotion-title">Продвижение</h2>
+            <div class="wheel-controls" hidden="">
+              <button class="turn prev" aria-label="Предыдущий кейс" aria-controls="cases">
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M4 12h16m-7-7 7 7-7 7"></path>
+                </svg>
+              </button>
+              <div class="markers"></div>
+              <span class="count" aria-hidden="true"></span>
+              <button class="turn next" aria-label="Следующий кейс" aria-controls="cases">
+                <svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+                  <path d="M4 12h16m-7-7 7 7-7 7"></path>
+                </svg>
+              </button>
+              <span class="sr" role="status" aria-atomic="true"></span>
+            </div>
+          </div>
+          <ul id="cases" class="promotion-list" role="list">
+            <li class="case" data-project="enduro">
+              <div class="case-head">
+                <div class="case-name">
+                  <span class="case-label">SEO</span>
+                  <h3>Эндуро Анапа</h3>
+                </div>
+                <p>
+                  Подобрал запросы для проката электромотоциклов в Анапе, обновил описание сайта и
+                  добавил запись прямо из карточки маршрута.
+                </p>
+                <div class="case-metric">
+                  <span class="case-label">Результат</span>
+                  <strong>С 15-го места в топ-5</strong>
+                  <span>в поисковой выдаче</span>
+                </div>
+              </div>
+              <div class="case-body">
+                <div>
+                  <h4>Задача</h4>
+                  <p>
+                    Привлечь клиентов из поиска по запросам о прокате электромотоциклов в Анапе.
+                  </p>
+                  <h4>Исходная ситуация и аудит</h4>
+                  <p>
+                    Сайт занимал 15-е место. При разборе запросов выделил два намерения. Одни
+                    посетители уже ищут прокат и сравнивают цены, другие выбирают маршрут для
+                    отдыха.
+                  </p>
+                  <h4>Ход работы</h4>
+                  <ol>
+                    <li>
+                      <strong>Семантическое ядро</strong> Собрал запросы о прокате
+                      электромотоциклов, турах на электробайках и активном отдыхе в Анапе. Для
+                      каждой группы выбрал подходящий раздел сайта.
+                    </li>
+                    <li>
+                      <strong>Структура страницы</strong> В заголовок вынес услугу и город. В
+                      описании указал цену от 2&nbsp;500&nbsp;₽ за час и маршрут к Кипарисовому
+                      озеру.
+                    </li>
+                    <li>
+                      <strong>Запуск</strong> Разместил рядом с каждым тарифом кнопку записи. При
+                      выборе тура в окне звонка видны его название и цена.
+                    </li>
+                    <li>
+                      <strong>Проверил позицию в поиске</strong> До оптимизации сайт был на 15-м
+                      месте. После обновления он вошёл в первую пятёрку.
+                    </li>
+                  </ol>
+                </div>
+                <div class="evidence">
+                  <table>
+                    <caption>
+                      Результаты SEO
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Показатель</th>
+                        <th scope="col">До</th>
+                        <th scope="col">После</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Место в поиске</th>
+                        <td>15-е</td>
+                        <td>Топ-5</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Рост позиции</th>
+                        <td>—</td>
+                        <td>≥ 10 мест</td>
+                      </tr>
+                    </tbody>
+                  </table>
+
+                  <a class="proof" href="https://enduro-anapa.ru/" target="_blank" rel="noopener"
+                    >Посмотреть сайт проката ↗</a
                   >
-                </h3>
+                </div>
               </div>
-              <p>
-                Подобрал поисковые запросы о прокате электромотоциклов в Анапе. Обновил заголовок и
-                описание сайта, добавил цены и подробности маршрутов.
-              </p>
-              <div class="case-metric">
-                <span class="case-label">Результат</span>
-                <strong>С 15-го места в топ-5</strong>
-                <span>в поисковой выдаче</span>
-              </div>
-            </li>
-            <li class="case">
-              <div class="case-name">
-                <span class="case-label">Таргет</span>
-                <h3>Школа иностранных языков</h3>
-              </div>
-              <p>
-                В плане рекламы разделил аудиторию по целям. Для подготовки к экзамену предлагаю
-                разбор заданий, для разговорного английского — пробный диалог с преподавателем.
-              </p>
-              <div class="case-metric">
-                <span class="case-label">Цель</span>
-                <strong>С 900 до 540 ₽</strong>
-                <span>за запись на пробный урок</span>
-              </div>
-            </li>
-            <li class="case">
-              <div class="case-name">
-                <span class="case-label">SEO</span>
-                <h3>Интернет-магазин мебели</h3>
-              </div>
-              <p>
-                Предложил группировать мебель по типу и размеру. Так по запросу «угловой диван до
-                220 см» покупатель сразу увидит подходящие модели, цены и сроки доставки.
-              </p>
-              <div class="case-metric">
-                <span class="case-label">Цель</span>
-                <strong>С 1&nbsp;200 до 2&nbsp;100</strong>
-                <span>переходов из поиска в месяц</span>
+              <div class="case-outcome">
+                <div class="outcome-title">
+                  <h4>Полученные результаты</h4>
+                  <span>SEO</span>
+                </div>
+                <dl>
+                  <div>
+                    <dt>Позиция до оптимизации</dt>
+                    <dd>15-е место</dd>
+                  </div>
+                  <div>
+                    <dt>Позиция после SEO</dt>
+                    <dd>Топ-5</dd>
+                  </div>
+                  <div>
+                    <dt>Рост в поисковой выдаче</dt>
+                    <dd>≥ 10 позиций</dd>
+                  </div>
+                </dl>
+                <p>
+                  После обновления посадочной страницы сайт вошёл в первую пятёрку органической
+                  выдачи. Из карточки маршрута теперь можно сразу перейти к записи на выбранный
+                  заезд.
+                </p>
               </div>
             </li>
-            <li class="case">
-              <div class="case-name">
-                <span class="case-label">Таргет</span>
-                <h3>«Я в деле»</h3>
+            <li class="case" data-project="school">
+              <div class="case-head">
+                <div class="case-name">
+                  <span class="case-label">Таргет · Медиаплан</span>
+                  <h3>Школа иностранных языков</h3>
+                </div>
+                <p>
+                  Подготовил два рекламных объявления и рассчитал бюджет для набора на пробные уроки
+                  английского. В расчёт включил явку учеников.
+                </p>
+                <div class="case-metric">
+                  <span class="case-label">Медиаплан</span>
+                  <strong>27&nbsp;000&nbsp;₽</strong>
+                  <span>бюджет на месяц</span>
+                </div>
               </div>
-              <p>
-                Вместе с командой запустил рекламу предпринимательской программы. При бюджете
-                10&nbsp;000&nbsp;₽ мы привлекли 200 участников.
-              </p>
-              <div class="case-metric">
-                <span class="case-label">Результат</span>
-                <strong>50 ₽</strong>
-                <span>за участника программы</span>
+              <div class="case-body">
+                <div>
+                  <h4>Задача</h4>
+                  <p>
+                    Разделить бюджет между двумя аудиториями и выбрать критерий для сравнения
+                    объявлений.
+                  </p>
+                  <h4>С чего начал</h4>
+                  <p>
+                    Запись ещё не означает, что ученик придёт на урок. Я сравнил, сколько школе
+                    стоит одно проведённое занятие при одинаковой цене заявки и разной явке.
+                  </p>
+                  <h4>Что я сделал</h4>
+                  <ol>
+                    <li>
+                      <strong>Разделил аудиторию по цели</strong> Выделил две группы с разными
+                      ожиданиями от первого занятия. Одной важно понять, где теряются баллы на
+                      экзамене. Второй нужна практика общения в поездке.
+                    </li>
+                    <li>
+                      <strong>Написал объявления</strong> Для каждой группы выбрал задание, которое
+                      ученик успеет выполнить за один урок. В обоих объявлениях предложил сразу
+                      записаться на занятие.
+                    </li>
+                    <li>
+                      <strong>Разделил бюджет на два этапа</strong> Для первого теста выделил в
+                      медиаплане поровну на оба объявления. Остальные 60% оставил на продвижение
+                      более эффективного варианта.
+                    </li>
+                    <li>
+                      <strong>Выбрал критерий отбора</strong> В медиаплане я привязал решение о
+                      перераспределении бюджета к стоимости проведённого урока и доле учеников,
+                      оплативших курс.
+                    </li>
+                  </ol>
+                </div>
+                <div class="evidence">
+                  <table>
+                    <caption>
+                      Распределение бюджета
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Этап</th>
+                        <th scope="col">Сумма</th>
+                        <th scope="col">Доля</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Экзамены</th>
+                        <td>5&nbsp;400&nbsp;₽</td>
+                        <td>20%</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Разговорная практика</th>
+                        <td>5&nbsp;400&nbsp;₽</td>
+                        <td>20%</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Резерв</th>
+                        <td>16&nbsp;200&nbsp;₽</td>
+                        <td>60%</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Всего</th>
+                        <td>27&nbsp;000&nbsp;₽</td>
+                        <td>100%</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p>
+                    При бюджете 5&nbsp;400&nbsp;₽ на аудиторию и десяти записях предельная стоимость
+                    лида (CPL) составляет 540&nbsp;₽.
+                  </p>
+                </div>
+              </div>
+              <div class="work-sample">
+                <div class="sample-head">
+                  <h4>Два объявления для пробного урока</h4>
+                  <a href="materials/school.csv" download="">Медиаплан · CSV ↓</a>
+                </div>
+                <p>
+                  В первом объявлении я показал, что ученик получит обратную связь по своему ответу.
+                  Во втором дал конкретную ситуацию для разговора.
+                </p>
+                <div class="creatives">
+                  <div>
+                    <small>01 / Экзамены · 5 400 ₽</small
+                    ><strong>Где теряются баллы?</strong>Разберите устное задание с преподавателем и
+                    узнайте, что исправить в следующем ответе.<span>Выбрать время разбора →</span>
+                  </div>
+                  <div>
+                    <small>02 / Разговорная практика · 5 400 ₽</small
+                    ><strong>Как начать разговор в поездке?</strong>Разыграйте с преподавателем
+                    диалог на стойке отеля. Научитесь уточнять условия брони на английском.<span
+                      >Записаться на диалог →</span
+                    >
+                  </div>
+                </div>
+                <p class="experiment">
+                  <b>Почему я учёл явку</b> Если из десяти записавшихся приходят шесть, проведённый
+                  урок обходится в 900&nbsp;₽. При девяти пришедших он стоит 600&nbsp;₽. Разница —
+                  300&nbsp;₽ на ученика при одинаковом CPL.
+                </p>
+              </div>
+              <div class="case-outcome">
+                <div class="outcome-title">
+                  <h4>Полученные результаты</h4>
+                  <span>Медиаплан</span>
+                </div>
+                <dl>
+                  <div>
+                    <dt>Готовые объявления</dt>
+                    <dd>2 варианта</dd>
+                  </div>
+                  <div>
+                    <dt>Бюджет теста в медиаплане</dt>
+                    <dd>10&nbsp;800&nbsp;₽</dd>
+                  </div>
+                  <div>
+                    <dt>Резерв на масштабирование</dt>
+                    <dd>16&nbsp;200&nbsp;₽</dd>
+                  </div>
+                </dl>
+                <p>
+                  Для подготовки к экзамену и разговорной практики я написал отдельные объявления. В
+                  медиаплане зафиксировал одинаковый бюджет теста, чтобы сравнить стоимость
+                  проведённого урока в двух аудиториях.
+                </p>
               </div>
             </li>
-            <li class="case">
-              <div class="case-name">
-                <span class="case-label">SEO</span>
-                <h3>Сервис по ремонту техники</h3>
+            <li class="case" data-project="furniture">
+              <div class="case-head">
+                <div class="case-name">
+                  <span class="case-label">SEO · Структура каталога</span>
+                  <h3>Интернет-магазин мебели</h3>
+                </div>
+                <p>
+                  Составил карту посадочных страниц для каталога диванов. Объединил близкие по
+                  смыслу запросы и указал, какие характеристики показать в каждой подборке.
+                </p>
+                <div class="case-metric">
+                  <span class="case-label">SEO-карта</span>
+                  <strong>4 страницы</strong>
+                  <span>под разные задачи покупателей</span>
+                </div>
               </div>
-              <p>
-                Для каждой неисправности предложил отдельную страницу. Если стиральная машина не
-                сливает воду, клиент сразу видит цену диагностики, сроки выезда и кнопку вызова
-                мастера.
-              </p>
-              <div class="case-metric">
-                <span class="case-label">Цель</span>
-                <strong>С 18 до 36</strong>
-                <span>заявок из поиска в месяц</span>
+              <div class="case-body">
+                <div>
+                  <h4>Задача</h4>
+                  <p>
+                    Помочь покупателю сразу открыть подходящую подборку и избежать дублей страниц в
+                    поиске.
+                  </p>
+                  <h4>С чего начал</h4>
+                  <p>
+                    Покупатель, который ищет диван шириной до 220 см, уже выбрал размер. Если
+                    отправить его в общий каталог, ему придётся задавать тот же фильтр повторно.
+                  </p>
+                  <h4>Что я сделал</h4>
+                  <ol>
+                    <li>
+                      <strong>Собрал запросы</strong> Разделил их по четырём признакам — ширине,
+                      наличию места для хранения, назначению дивана и типу помещения.
+                    </li>
+                    <li>
+                      <strong>Объединил синонимы</strong> Для «до 220 см» и «до 2,2 метра» оставил
+                      одну страницу. Покупатель увидит одинаковый ассортимент при обеих
+                      формулировках.
+                    </li>
+                    <li>
+                      <strong>Составил задание для каталога</strong> Для диванов с ящиком указал
+                      фото открытого короба, для ежедневного сна — размер спального места и механизм
+                      раскладки. Добавил адреса подборок в карту запросов.
+                    </li>
+                    <li>
+                      <strong>Проверил карту запросов</strong> Сверил пары запросов с адресами
+                      страниц. Для каждой группы закрепил один URL, а для каждой фразы указал, что
+                      проверить на странице.
+                    </li>
+                  </ol>
+                </div>
+                <div class="evidence">
+                  <table>
+                    <caption>
+                      Кластеризация запросов
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Кластер</th>
+                        <th scope="col">Запросы</th>
+                        <th scope="col">URL</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Ширина</th>
+                        <td>2</td>
+                        <td>1</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Хранение</th>
+                        <td>2</td>
+                        <td>1</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Для сна</th>
+                        <td>2</td>
+                        <td>1</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Для кухни</th>
+                        <td>2</td>
+                        <td>1</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Всего</th>
+                        <td>8</td>
+                        <td>4</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p>
+                    Кластер — группа запросов с одной задачей покупателя. В карте каждому кластеру
+                    соответствует отдельная подборка.
+                  </p>
+                </div>
+              </div>
+              <div class="work-sample">
+                <div class="sample-head">
+                  <h4>Карта посадочных страниц</h4>
+                  <a href="materials/furniture.csv" download="">Карта запросов · CSV ↓</a>
+                </div>
+                <p>
+                  Для каждой пары запросов я выбрал один адрес подборки. В файле указал требования к
+                  содержанию страниц.
+                </p>
+                <div class="key-map">
+                  <div>
+                    <b>Ширина</b><span>угловой диван до 220 см · угловые диваны до 2,2 метра</span
+                    ><code>/sofas/corner/220</code>
+                  </div>
+                  <div>
+                    <b>Хранение</b
+                    ><span>диван с ящиком для белья · купить диван с бельевым коробом</span
+                    ><code>/sofas/storage</code>
+                  </div>
+                  <div>
+                    <b>Назначение</b
+                    ><span>диван для ежедневного сна · диван для сна на каждый день</span
+                    ><code>/sofas/sleep</code>
+                  </div>
+                  <div>
+                    <b>Помещение</b><span>диван в маленькую кухню · компактный кухонный диван</span
+                    ><code>/sofas/kitchen</code>
+                  </div>
+                </div>
+                <p class="experiment">
+                  <b>Решение для каталога</b> Запросы «диван с ящиком для белья» и «купить диван с
+                  бельевым коробом» ведут на одну подборку. В требованиях к ней я указал фото
+                  открытого ящика, цену и наличие товара.
+                </p>
+              </div>
+              <div class="case-outcome">
+                <div class="outcome-title">
+                  <h4>Полученные результаты</h4>
+                  <span>Семантическое ядро</span>
+                </div>
+                <dl>
+                  <div>
+                    <dt>Поисковые запросы</dt>
+                    <dd>8</dd>
+                  </div>
+                  <div>
+                    <dt>Уникальные URL</dt>
+                    <dd>4</dd>
+                  </div>
+                  <div>
+                    <dt>Запросы с выбранной страницей</dt>
+                    <dd>8 из 8</dd>
+                  </div>
+                </dl>
+                <p>
+                  Для восьми формулировок я выделил четыре поисковых намерения. В итоговой карте у
+                  каждой группы есть свой адрес и требования к содержанию страницы.
+                </p>
+              </div>
+            </li>
+            <li class="case" data-project="program">
+              <div class="case-head">
+                <div class="case-name">
+                  <span class="case-label">Таргет</span>
+                  <h3>«Я в деле»</h3>
+                </div>
+                <p>
+                  Вместе с командой запустил рекламу предпринимательской программы. На набор 200
+                  участников мы потратили 10&nbsp;000&nbsp;₽.
+                </p>
+                <div class="case-metric">
+                  <span class="case-label">Результат</span>
+                  <strong>50 ₽</strong>
+                  <span>за участника программы</span>
+                </div>
+              </div>
+              <div class="case-body">
+                <div>
+                  <h4>Задача</h4>
+                  <p>
+                    Набрать участников предпринимательской программы «Я в деле» через
+                    таргетированную рекламу.
+                  </p>
+                  <h4>Исходная ситуация и аудит</h4>
+                  <p>
+                    Бюджет кампании составил 10&nbsp;000&nbsp;₽. Для оценки выбрал стоимость
+                    привлечения участника. Одни только переходы по объявлению не показывают, сколько
+                    людей пришло в программу.
+                  </p>
+                  <h4>Ход работы</h4>
+                  <ol>
+                    <li>
+                      <strong>Критерий успеха</strong> Разделил показатели по этапам. Клик
+                      показывает интерес, регистрация — намерение, а участие в программе — итог
+                      набора.
+                    </li>
+                    <li>
+                      <strong>Запуск</strong> С командой запустил рекламу набора в программу. По
+                      итогам кампании сопоставил расходы с числом привлечённых участников.
+                    </li>
+                    <li>
+                      <strong>Рассчитал стоимость привлечения</strong> На одного привлечённого
+                      участника пришлось 50&nbsp;₽ рекламных расходов. Эту сумму взял за основу
+                      медиаплана следующего набора.
+                    </li>
+                    <li>
+                      <strong>План повторного запуска</strong> Для следующего набора предлагаю
+                      проверить два объявления. Первое приглашает найти команду, второе — проверить
+                      идею с наставником. Сравнить их можно по расходам на участника в каждой
+                      группе.
+                    </li>
+                  </ol>
+                </div>
+                <div class="evidence">
+                  <table>
+                    <caption>
+                      Результаты кампании
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Показатель</th>
+                        <th scope="col">Факт</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Расходы на рекламу</th>
+                        <td>10&nbsp;000&nbsp;₽</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Участники</th>
+                        <td>200</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Стоимость участника</th>
+                        <td>50&nbsp;₽</td>
+                      </tr>
+                    </tbody>
+                  </table>
+
+                  <table class="plan">
+                    <caption>
+                      Медиаплан следующего набора
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">CR в участие</th>
+                        <th scope="col">Клики</th>
+                        <th scope="col">Макс. CPC</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">5%</th>
+                        <td>4&nbsp;000</td>
+                        <td>2,50&nbsp;₽</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">10%</th>
+                        <td>2&nbsp;000</td>
+                        <td>5&nbsp;₽</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">20%</th>
+                        <td>1&nbsp;000</td>
+                        <td>10&nbsp;₽</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p>
+                    CR показывает, какая доля перешедших по рекламе станет участниками. Для каждого
+                    сценария я рассчитал максимальную цену клика (CPC), при которой
+                    10&nbsp;000&nbsp;₽ хватит на привлечение 200 человек.
+                  </p>
+                </div>
+              </div>
+              <div class="case-outcome">
+                <div class="outcome-title">
+                  <h4>Полученные результаты</h4>
+                  <span>Таргет</span>
+                </div>
+                <dl>
+                  <div>
+                    <dt>Расходы на рекламу</dt>
+                    <dd>10&nbsp;000&nbsp;₽</dd>
+                  </div>
+                  <div>
+                    <dt>Участники из рекламы</dt>
+                    <dd>200</dd>
+                  </div>
+                  <div>
+                    <dt>CPA · цена привлечения участника</dt>
+                    <dd>50&nbsp;₽</dd>
+                  </div>
+                </dl>
+                <p>
+                  Вместе с командой привлёк 200 участников. Для расчёта CPA разделил расходы на
+                  число участников программы. На каждую тысячу рублей рекламного бюджета приходилось
+                  20 человек.
+                </p>
+              </div>
+            </li>
+            <li class="case" data-project="repair">
+              <div class="case-head">
+                <div class="case-name">
+                  <span class="case-label">SEO · Прототип и аналитика</span>
+                  <h3>Сервис по ремонту техники</h3>
+                </div>
+                <p>
+                  Собрал прототип формы вызова мастера и проверил, что при смене поломки в заявке не
+                  остаётся старое описание.
+                </p>
+                <div class="case-metric">
+                  <span class="case-label">Проверка прототипа</span>
+                  <strong>6 из 6</strong>
+                  <span>сценариев пройдено</span>
+                </div>
+              </div>
+              <div class="case-body">
+                <div>
+                  <h4>Задача</h4>
+                  <p>
+                    Дать клиенту возможность указать симптом без самостоятельной диагностики и
+                    связать обращение с оплатой ремонта.
+                  </p>
+                  <h4>С чего начал</h4>
+                  <p>
+                    Если клиент меняет выбор после просмотра заявки, мастер может получить
+                    устаревшие сведения. Я проверил все переходы между тремя вариантами поломки.
+                  </p>
+                  <h4>Что я сделал</h4>
+                  <ol>
+                    <li>
+                      <strong>Разобрал запросы</strong> Выбрал три симптома для формы. Стиральная
+                      машина не отжимает бельё, не сливает воду или не включается.
+                    </li>
+                    <li>
+                      <strong>Собрал прототип</strong> Вынес на первый экран стоимость диагностики и
+                      время выезда. Связал выбор неисправности с заголовком и текстом заявки, чтобы
+                      клиенту не пришлось вводить одно и то же дважды.
+                    </li>
+                    <li>
+                      <strong>Проверил смену выбора</strong> Для каждой поломки по очереди выбрал
+                      два других варианта. Проверил заголовок, сброс старого текста и новый
+                      предпросмотр заявки.
+                    </li>
+                    <li>
+                      <strong>Описал воронку</strong> Разделил просмотр страницы, звонок, отправку
+                      формы, уникальное обращение и оплату. Для устранения дублей предусмотрел
+                      сверку звонков и форм по номеру обращения.
+                    </li>
+                  </ol>
+                </div>
+                <div class="evidence">
+                  <table>
+                    <caption>
+                      Проверка формы
+                    </caption>
+                    <thead>
+                      <tr>
+                        <th scope="col">Исходный выбор</th>
+                        <th scope="col">Проверки</th>
+                        <th scope="col">Ошибки</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <th scope="row">Не отжимает</th>
+                        <td>2</td>
+                        <td>0</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Не сливает воду</th>
+                        <td>2</td>
+                        <td>0</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Не включается</th>
+                        <td>2</td>
+                        <td>0</td>
+                      </tr>
+                      <tr>
+                        <th scope="row">Всего</th>
+                        <td>6</td>
+                        <td>0</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  <p>
+                    Автоматическая проверка охватила логику формы в прототипе. Заявки мастеру не
+                    отправлялись.
+                  </p>
+                  <a class="proof" href="materials/repair-checks.csv" download=""
+                    >Протокол проверок · CSV ↓</a
+                  >
+                </div>
+              </div>
+              <div class="work-sample">
+                <div class="sample-head">
+                  <h4>Прототип заявки на ремонт</h4>
+                  <a href="materials/repair.csv" download="">План аналитики · CSV ↓</a>
+                </div>
+                <div class="mock">
+                  <div>
+                    <small>МАКЕТ · ВЫЕЗДНОЙ РЕМОНТ</small
+                    ><strong>Машина не отжимает бельё?</strong>Диагностика от 500 ₽ · Выезд от 60
+                    минут
+                  </div>
+                  <div>
+                    <label for="issue">Неисправность</label
+                    ><select id="issue">
+                      <option>Не отжимает бельё</option>
+                      <option>Не сливает воду</option>
+                      <option>Не включается</option></select
+                    ><button type="button" class="demo-action">Предпросмотр заявки →</button
+                    ><output for="issue" class="demo-result">Данные никуда не отправляются.</output>
+                  </div>
+                </div>
+                <p class="experiment">
+                  <b>Как учитываю лиды</b> Клик по номеру телефона ещё не подтверждает звонок. В
+                  схеме аналитики я предусмотрел сверку с журналом вызовов. Если один клиент
+                  позвонил и заполнил форму по тому же ремонту, в отчёт попадёт один лид.
+                </p>
+              </div>
+              <div class="case-outcome">
+                <div class="outcome-title">
+                  <h4>Полученные результаты</h4>
+                  <span>Прототип и аналитика</span>
+                </div>
+                <dl>
+                  <div>
+                    <dt>Пройденные проверки</dt>
+                    <dd>6 из 6</dd>
+                  </div>
+                  <div>
+                    <dt>Ошибки при смене выбора</dt>
+                    <dd>0</dd>
+                  </div>
+                  <div>
+                    <dt>События в схеме аналитики</dt>
+                    <dd>5</dd>
+                  </div>
+                </dl>
+                <p>
+                  Во всех шести проверках заголовок и предпросмотр совпали с последним выбором
+                  клиента. Для аналитики я описал путь от первого просмотра страницы до оплаты
+                  ремонта.
+                </p>
               </div>
             </li>
           </ul>
+          <button class="continue-case" hidden="">
+            <span>Далее</span><strong></strong
+            ><svg viewBox="0 0 24 24" class="icon" aria-hidden="true">
+              <path d="M4 12h16m-7-7 7 7-7 7"></path>
+            </svg>
+          </button>
+        </div>
+      </section>
+      <section class="skills wrap" id="skills" aria-labelledby="skills-title">
+        <h2 id="skills-title">Профессиональные навыки</h2>
+        <div class="skill-grid">
+          <article>
+            <h3>SEO</h3>
+            <p>
+              Группирую поисковые запросы, проектирую структуру каталога и проверяю изменения
+              позиций.
+            </p>
+            <a href="#promotion" data-show="furniture">Семантическое ядро ↑</a>
+          </article>
+          <article>
+            <h3>Таргетированная реклама</h3>
+            <p>Разделяю аудиторию по мотивам, готовлю объявления и планирую тестовый бюджет.</p>
+            <a href="#promotion" data-show="school">Объявления и медиаплан ↑</a>
+          </article>
+          <article>
+            <h3>Веб-разработка</h3>
+            <p>
+              Верстаю адаптивные страницы на HTML, CSS и JavaScript. Продумываю путь от выбора
+              услуги до записи.
+            </p>
+            <a href="#promotion" data-show="enduro">Сайт проката ↑</a>
+          </article>
+          <article>
+            <h3>Веб-аналитика</h3>
+            <p>
+              Проектирую события для звонков, форм и оплат. Проверяю, какие обращения превращаются в
+              заказы.
+            </p>
+            <a href="#promotion" data-show="repair">Схема событий ↑</a>
+          </article>
+          <article>
+            <h3>Power BI</h3>
+            <p>
+              Собираю дашборды с фильтрами по датам и категориям. Сравниваю динамику показателей по
+              периодам.
+            </p>
+            <a href="#power-bi">Карточка Power BI ↑</a>
+          </article>
+          <article>
+            <h3>Экономика рекламы</h3>
+            <p>Рассчитываю стоимость участника и допустимую цену клика при разной конверсии.</p>
+            <a href="#promotion" data-show="program">Расчёт для «Я в деле» ↑</a>
+          </article>
+          <article>
+            <h3>Управление проектами</h3>
+            <p>
+              Организую встречи сообщества, собираю данные о работе площадки и описываю порядок
+              ведения проектов.
+            </p>
+            <a href="#unicorns">Опыт в Unicorns’ Room ↓</a>
+          </article>
         </div>
       </section>
       <section class="about" id="about">
         <div class="wrap about-grid">
           <h2>Обо мне</h2>
           <div class="background">
+            <article id="unicorns">
+              <h3>Unicorns’ Room · Комьюнити-менеджер</h3>
+              <p>
+                С мая 2026 года веду сообщество из 200 участников на платформе для стартапов,
+                модерирую встречи и собираю данные о работе площадки. Разработал порядок ведения
+                проектов на платформе.
+              </p>
+            </article>
+
             <article>
               <h3>Образование</h3>
               <p>
@@ -385,14 +1105,6 @@
                 <li>Курс «Ведение проектных команд» в РЭУ им. Г. В. Плеханова.</li>
               </ul>
             </article>
-            <article>
-              <h3>Unicorns’ Room</h3>
-              <p>
-                С мая 2026 года работаю комьюнити-менеджером платформы для стартапов. Веду
-                сообщество из 200 участников, модерирую встречи и собираю данные о работе площадки.
-                Разработал порядок ведения проектов на платформе.
-              </p>
-            </article>
             <div class="profiles">
               <a href="https://leader-id.ru/users/2569285" target="_blank" rel="noopener"
                 >Leader-ID</a
@@ -413,7 +1125,7 @@
           <h2>Контакты</h2>
           <div class="socials">
             <a href="https://t.me/Vacheslav_Gri" target="_blank" rel="noopener"
-              ><svg class="icon"><use href="#plane" /></svg>Telegram</a
+              ><svg class="icon"><use href="#plane"></use></svg>Telegram</a
             >
           </div>
         </div>
